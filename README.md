@@ -80,7 +80,7 @@ Ao concluir a opção **`1`** ou qualquer etapa da opção **`2`**, o `install.s
 * **Instalação nativa:** baixa `flatpak`, `bazaar` e `flatseal` pelos repositórios oficiais do Arch, sem depender de Snap ou AUR.
 * **Escopo de usuário:** registra o Flathub no nível do usuário para manter os aplicativos isolados do restante do sistema.
 
-### 4. `cli-utils.sh` — `btop`, Git, opções de Python e config inicial
+### 4. `cli-utils.sh` — Btop, Git, opções de Python e config inicial
 
 * **Utilitários de terminal:** instala `btop` para monitoramento e `fastfetch` para resumo do sistema.
 * **Ecossistema Git:** instala `git`, `git-lfs` (com inicialização de usuário), `github-cli`, `lazygit` e `tig` pelos repositórios oficiais.

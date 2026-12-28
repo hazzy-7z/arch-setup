@@ -1,4 +1,5 @@
-# arch-base-setup
+
+# ARCH-SETUP
 
 Kit enxuto e autônomo de pós-instalação para **Arch Linux**, independente de interface gráfica (DE).
 
@@ -26,24 +27,19 @@ Kit enxuto e autônomo de pós-instalação para **Arch Linux**, independente de
 
    ```bash
    sudo pacman -S --needed git
-   git clone [https://github.com/hazzy-7z/arch-base-setup.git](https://github.com/hazzy-7z/arch-base-setup.git)
+   git clone https://github.com/hazzy-7z/arch-base-setup.git
    cd arch-base-setup
-
-```
-
 2. Revise os scripts antes de executar para confirmar pacotes, drivers e flags do seu ambiente.
 3. Dê permissão de execução apenas ao orquestrador (`install.sh`):
-```bash
-chmod +x install.sh
-
-```
+	```bash
+	chmod +x install.sh
+	```
 
 
 4. Inicie o fluxo no terminal e informe a chave solicitada:
-```bash
-./install.sh
-
-```
+	```bash
+	./install.sh
+	```
 
 
 
@@ -99,11 +95,3 @@ Ao concluir a opção **`1`** ou qualquer etapa da opção **`2`**, o `install.s
 
 * Autor: **[hazzy-7z](https://github.com/hazzy-7z)**
 
-```
-
-<ElicitationsGroup message="Se quiser avançar com o repositório:">
-  <Elicitation label="Adicionar arquivo pacotes.txt de exemplo" query="Crie um exemplo enxuto de pacotes.txt compatível com o system_base.sh do arch-base-setup."/>
-  <Elicitation label="Comandos para subir no GitHub" query="Me passe os comandos git para commitar e enviar essas alterações para [https://github.com/hazzy-7z/arch-base-setup.git](https://github.com/hazzy-7z/arch-base-setup.git)."/>
-</ElicitationsGroup>
-
-```
